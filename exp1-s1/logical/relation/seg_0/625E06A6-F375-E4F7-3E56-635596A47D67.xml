@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="reserva_pasajero_FK" directorySegmentName="seg_0" id="625E06A6-F375-E4F7-3E56-635596A47D67">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:47:12 UTC</createdTime>
+<generatorID>67C7960D-B26A-3C12-AC3D-39C3C26A5F99</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<sourcePk>EA720537-20D1-9BBC-5CD8-046FFFE2BD15</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>9F075920-CBA9-EF76-15AB-A5515B41BF10</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D5F2C1AF-8722-B370-7CB3-1A4395065A34</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

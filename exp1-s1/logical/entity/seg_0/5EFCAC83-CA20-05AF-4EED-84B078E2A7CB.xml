@@ -1,0 +1,58 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="5EFCAC83-CA20-05AF-4EED-84B078E2A7CB" name="genero">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:21:18 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="F4B6E7A1-3AA9-0F29-8933-6BDEE060338A">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:21:21 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="EA15BA31-6E48-7FE2-EFF4-681686EA1F9D">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:26:58 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="4B968E0C-76AB-ABEE-613A-2C5661C6D72E" name="genero_PK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:24:58 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>F4B6E7A1-3AA9-0F29-8933-6BDEE060338A</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

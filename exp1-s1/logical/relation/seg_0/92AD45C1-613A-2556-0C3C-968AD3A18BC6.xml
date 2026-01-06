@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="pasajero_identificador_tipo_FK" directorySegmentName="seg_0" id="92AD45C1-613A-2556-0C3C-968AD3A18BC6">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:47:12 UTC</createdTime>
+<generatorID>1A59414D-755A-AE14-ADBF-EA152C461A81</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<sourcePk>E55B578D-7937-FA79-B8D9-BAEDEF9EB808</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>69FF6BD5-5BCE-0A22-7319-46AD40EEA472</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>9F075920-CBA9-EF76-15AB-A5515B41BF10</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

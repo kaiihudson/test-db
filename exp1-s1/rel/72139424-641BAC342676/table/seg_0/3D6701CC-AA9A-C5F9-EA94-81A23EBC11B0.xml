@@ -1,0 +1,49 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="3D6701CC-AA9A-C5F9-EA94-81A23EBC11B0" name="genero">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>5EFCAC83-CA20-05AF-4EED-84B078E2A7CB</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="0B0BD932-D3D9-1F54-E2CD-59A201E23863">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>F4B6E7A1-3AA9-0F29-8933-6BDEE060338A</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre" id="43932904-222F-742E-8400-6A72E7A6A9C3">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>EA15BA31-6E48-7FE2-EFF4-681686EA1F9D</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2A452A75-6B21-28C3-72EA-A9D9B3430687" name="genero_PK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>4B968E0C-76AB-ABEE-613A-2C5661C6D72E</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0B0BD932-D3D9-1F54-E2CD-59A201E23863"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

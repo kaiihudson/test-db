@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="8B417141-313C-9F65-04DC-69D7E80ECB3D" name="pasajero">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>9F075920-CBA9-EF76-15AB-A5515B41BF10</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="261DD3B4-0EDB-9FC4-C66B-1E141189D9B8">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>A9C3D3C8-A612-3B70-3084-6E972DFCB71F</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="identificador_tipo" id="96458E9B-D473-60DD-993E-E962A92E7B81">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>341E20F5-D2D2-18FE-E8C4-926B65569A1E</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="1A59414D-755A-AE14-ADBF-EA152C461A81" referredColumn="E866DF17-0501-CF04-F0A7-D927276C1F6C"/>
+</associations>
+</Column>
+<Column name="identificador" id="8C41FE28-D0A6-19FD-F34F-3EEE93BE446E">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>05BF2403-BE03-B6C5-7965-5341F6717F3A</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_completo" id="2DA5D43D-487D-D47D-6A95-B3F7CF311223">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>FE446A93-4257-2A5F-C174-99F9BBF9EEB7</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nacionalidad" id="D4F1A931-F92B-8B99-86D9-408111C0E281">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>4E517433-CD7F-1622-3240-1052DBE34D74</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono_personal" id="27C1B179-F6DD-0668-334E-C5B4C38CA2C2">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>A7F2F7EE-9E1E-531B-72DC-C2A1333C76AF</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="telefono_contacto" id="030C1EF8-2E38-503E-DE68-F5FC284D66FB">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>DD712E31-7F8B-3D6E-A149-BDB3B89847BE</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0B5B7A2C-3D35-274D-ECCA-C143DAF7D96C" name="pasajero_PK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>EA720537-20D1-9BBC-5CD8-046FFFE2BD15</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="261DD3B4-0EDB-9FC4-C66B-1E141189D9B8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="92F18DF7-CA7C-8226-CC08-815FB5F9D76E" name="pasajero_identificador_tipo_FK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:46:08 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="96458E9B-D473-60DD-993E-E962A92E7B81"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,146 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="7F1FD72B-2307-CDC2-6F0C-94A4266B0FCA" name="reserva">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>D5F2C1AF-8722-B370-7CB3-1A4395065A34</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id" id="53B91826-A3BD-F51B-6FC8-A5788139122A">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>0492D69D-D622-9015-B0B2-ED4DFDED69AF</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pasajero_id" id="D47FF517-E15E-9C79-DDAB-5D95AC497A01">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>8D37FBAA-6DF5-4A58-FA6A-E7E17F0652AD</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="67C7960D-B26A-3C12-AC3D-39C3C26A5F99" referredColumn="261DD3B4-0EDB-9FC4-C66B-1E141189D9B8"/>
+</associations>
+</Column>
+<Column name="vuelo_id" id="679EE39D-6FF8-94C6-55C7-51628EE19BD6">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>760A2C6B-F26B-4CBD-9FBA-467728458D53</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="710B7911-1011-67BB-63ED-FD00C5B31D59" referredColumn="E7225D74-3817-0318-ACC1-1621B42386A0"/>
+</associations>
+</Column>
+<Column name="numero_reserva" id="BBF7000B-2EFD-F41A-21B5-EEA730C4CB1D">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>A17C2CA3-BA3A-9ACF-16CC-4011A09FACF3</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT057</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_viaje" id="07553050-8169-E6BF-9F54-DF04C222202B">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>4CC8A3E1-EEFF-91C6-951E-55F896070B11</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="estado" id="C265B832-C0DE-DE9C-8075-EF9251D74CC8">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>DE084F2A-09D6-BD51-B065-D39A8C0EDBA8</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="vendedor_id" id="C642B5E0-D8BE-C0D3-EE5C-3CD966C8AAF4">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>78EA81E2-FFCC-56A2-F480-BD5DD74DA836</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="59E63F5F-7D4A-4057-A136-8E4CF49EA3B4" referredColumn="A4964D7D-0CF1-8578-FAC1-99D45D953133"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4AA728DA-66CA-B66C-E94C-2897654164C9" name="reserva_PK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:45:07 UTC</createdTime>
+<generatorID>DDF98322-912C-C7BA-EC33-F0D8E5347F6F</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="53B91826-A3BD-F51B-6FC8-A5788139122A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8DFC89A0-0B22-1944-35A2-99152ECBA6AF" name="reserva_empleado_FK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:46:38 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C642B5E0-D8BE-C0D3-EE5C-3CD966C8AAF4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C8C82A01-95E7-7C4D-1070-E00C01257854" name="reserva_pasajero_FK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:46:38 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D47FF517-E15E-9C79-DDAB-5D95AC497A01"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A306427A-E5AA-C534-063A-E75ECE6107FE" name="reserva_vuelo_FK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:46:48 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="679EE39D-6FF8-94C6-55C7-51628EE19BD6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

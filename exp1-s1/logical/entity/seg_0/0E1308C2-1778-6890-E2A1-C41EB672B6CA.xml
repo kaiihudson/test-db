@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="0E1308C2-1778-6890-E2A1-C41EB672B6CA" name="vuelo">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:19:37 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="3256EA29-94F5-35CB-5468-367F0DE7A6B7">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:19:44 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha despegue" id="08CEB808-129C-B34A-E9B1-0B35CB83AC31">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:19:45 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha llegada" id="5CABEA98-E8CD-3E66-E95C-992D478006EF">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:19:50 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero vuelo" id="9EB6722F-CF83-34E4-BEF9-A3ED1A17E61C">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:19:53 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="hora salida" id="2954389B-3AF4-AB83-4942-75D39BE5200E">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:19:59 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="ABC6C892-52CF-CEEE-9A9D-340C6A5F2E2F" name="vuelo_PK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:27:16 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3256EA29-94F5-35CB-5468-367F0DE7A6B7</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

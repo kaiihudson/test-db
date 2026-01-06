@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="reserva_vuelo_FK" directorySegmentName="seg_0" id="69EF1EEC-F2AE-E0C3-8BB8-946DB0DBF17B">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:47:12 UTC</createdTime>
+<generatorID>710B7911-1011-67BB-63ED-FD00C5B31D59</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<sourcePk>ABC6C892-52CF-CEEE-9A9D-340C6A5F2E2F</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0E1308C2-1778-6890-E2A1-C41EB672B6CA</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D5F2C1AF-8722-B370-7CB3-1A4395065A34</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

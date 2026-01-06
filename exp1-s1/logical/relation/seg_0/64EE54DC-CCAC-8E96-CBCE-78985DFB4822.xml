@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="empleado_genero_FK" directorySegmentName="seg_0" id="64EE54DC-CCAC-8E96-CBCE-78985DFB4822">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:47:12 UTC</createdTime>
+<generatorID>00157BFB-5934-A097-61A3-2C2C33379181</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<sourcePk>4B968E0C-76AB-ABEE-613A-2C5661C6D72E</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>5EFCAC83-CA20-05AF-4EED-84B078E2A7CB</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F511B7F6-0520-8E7A-B0B2-A0F6AFD0F9F9</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

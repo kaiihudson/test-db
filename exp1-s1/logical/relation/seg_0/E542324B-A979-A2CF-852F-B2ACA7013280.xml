@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="reserva_empleado_FK" directorySegmentName="seg_0" id="E542324B-A979-A2CF-852F-B2ACA7013280">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 19:47:12 UTC</createdTime>
+<generatorID>59E63F5F-7D4A-4057-A136-8E4CF49EA3B4</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<sourcePk>03CD508A-C8B6-BF27-8C07-DE0B66405BC5</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F511B7F6-0520-8E7A-B0B2-A0F6AFD0F9F9</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>D5F2C1AF-8722-B370-7CB3-1A4395065A34</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

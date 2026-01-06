@@ -1,0 +1,114 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9F075920-CBA9-EF76-15AB-A5515B41BF10" name="pasajero">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:20:10 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="A9C3D3C8-A612-3B70-3084-6E972DFCB71F">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:20:21 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="identificador tipo" id="341E20F5-D2D2-18FE-E8C4-926B65569A1E">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:20:38 UTC</createdTime>
+<generatorID>92AD45C1-613A-2556-0C3C-968AD3A18BC6</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<referedAttribute>C4CE0AED-2ABF-9007-6E05-1191D7CB6DF9</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="identificador" id="05BF2403-BE03-B6C5-7965-5341F6717F3A">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:20:23 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre completo" id="FE446A93-4257-2A5F-C174-99F9BBF9EEB7">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:20:29 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nacionalidad" id="4E517433-CD7F-1622-3240-1052DBE34D74">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:20:56 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono personal" id="A7F2F7EE-9E1E-531B-72DC-C2A1333C76AF">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:21:03 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="telefono contacto" id="DD712E31-7F8B-3D6E-A149-BDB3B89847BE">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:21:12 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EA720537-20D1-9BBC-5CD8-046FFFE2BD15" name="pasajero_PK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:26:05 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>A9C3D3C8-A612-3B70-3084-6E972DFCB71F</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

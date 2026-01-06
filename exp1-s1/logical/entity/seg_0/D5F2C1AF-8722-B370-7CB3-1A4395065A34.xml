@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D5F2C1AF-8722-B370-7CB3-1A4395065A34" name="reserva">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:21:30 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id" id="0492D69D-D622-9015-B0B2-ED4DFDED69AF">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:21:33 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="pasajero id" id="8D37FBAA-6DF5-4A58-FA6A-E7E17F0652AD">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:21:44 UTC</createdTime>
+<generatorID>625E06A6-F375-E4F7-3E56-635596A47D67</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<referedAttribute>A9C3D3C8-A612-3B70-3084-6E972DFCB71F</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="vuelo id" id="760A2C6B-F26B-4CBD-9FBA-467728458D53">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:22:09 UTC</createdTime>
+<generatorID>69EF1EEC-F2AE-E0C3-8BB8-946DB0DBF17B</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<referedAttribute>3256EA29-94F5-35CB-5468-367F0DE7A6B7</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero reserva" id="A17C2CA3-BA3A-9ACF-16CC-4011A09FACF3">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:21:35 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT057</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha viaje" id="4CC8A3E1-EEFF-91C6-951E-55F896070B11">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:22:23 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado" id="DE084F2A-09D6-BD51-B065-D39A8C0EDBA8">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:22:29 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="vendedor id" id="78EA81E2-FFCC-56A2-F480-BD5DD74DA836">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:22:34 UTC</createdTime>
+<generatorID>E542324B-A979-A2CF-852F-B2ACA7013280</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<referedAttribute>A1B6C7D2-284D-5E52-CE58-380995C918A2</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="DDF98322-912C-C7BA-EC33-F0D8E5347F6F" name="reserva_PK">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-06 17:27:28 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>0492D69D-D622-9015-B0B2-ED4DFDED69AF</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
