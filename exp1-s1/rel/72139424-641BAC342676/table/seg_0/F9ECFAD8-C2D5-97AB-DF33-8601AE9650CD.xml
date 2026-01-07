@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F9ECFAD8-C2D5-97AB-DF33-8601AE9650CD" name="empleado">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F9ECFAD8-C2D5-97AB-DF33-8601AE9650CD" name="EMPLEADO">
 <createdBy>Eugenio</createdBy>
 <createdTime>2026-01-06 19:45:07 UTC</createdTime>
 <generatorID>F511B7F6-0520-8E7A-B0B2-A0F6AFD0F9F9</generatorID>
@@ -24,7 +24,6 @@
 <createdTime>2026-01-06 19:45:07 UTC</createdTime>
 <generatorID>CAA66BBB-C54C-1F31-7136-816B47BA848A</generatorID>
 <ownerDesignName>exp1-s1</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
@@ -36,7 +35,6 @@
 <createdTime>2026-01-06 19:45:07 UTC</createdTime>
 <generatorID>588E039A-0906-7F43-B94B-7DBB4FBEE517</generatorID>
 <ownerDesignName>exp1-s1</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
@@ -115,6 +113,19 @@
 <use>1</use>
 <logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="contacto_externo" id="A3BCBE51-5261-A461-0A00-69E31A8D7AD1">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-07 15:07:54 UTC</createdTime>
+<generatorID>5E66B393-B0D5-6276-DCE5-74E77FFA7CBF</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
 </columns>

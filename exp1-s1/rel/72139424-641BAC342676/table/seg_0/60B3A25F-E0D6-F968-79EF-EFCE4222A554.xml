@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="60B3A25F-E0D6-F968-79EF-EFCE4222A554" name="vuelo">
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="60B3A25F-E0D6-F968-79EF-EFCE4222A554" name="VUELO">
 <createdBy>Eugenio</createdBy>
 <createdTime>2026-01-06 19:45:07 UTC</createdTime>
 <generatorID>0E1308C2-1778-6890-E2A1-C41EB672B6CA</generatorID>
@@ -24,7 +24,6 @@
 <createdTime>2026-01-06 19:45:07 UTC</createdTime>
 <generatorID>08CEB808-129C-B34A-E9B1-0B35CB83AC31</generatorID>
 <ownerDesignName>exp1-s1</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT007</logicalDatatype>
@@ -36,7 +35,6 @@
 <createdTime>2026-01-06 19:45:07 UTC</createdTime>
 <generatorID>5CABEA98-E8CD-3E66-E95C-992D478006EF</generatorID>
 <ownerDesignName>exp1-s1</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT007</logicalDatatype>
@@ -48,7 +46,6 @@
 <createdTime>2026-01-06 19:45:07 UTC</createdTime>
 <generatorID>9EB6722F-CF83-34E4-BEF9-A3ED1A17E61C</generatorID>
 <ownerDesignName>exp1-s1</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT011</logicalDatatype>
@@ -60,10 +57,33 @@
 <createdTime>2026-01-06 19:45:07 UTC</createdTime>
 <generatorID>2954389B-3AF4-AB83-4942-75D39BE5200E</generatorID>
 <ownerDesignName>exp1-s1</ownerDesignName>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="origen" id="190EA21B-41E5-0921-F8FE-44CE2986738F">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-07 15:07:54 UTC</createdTime>
+<generatorID>9B1340B4-890B-1674-9286-F3FB87805802</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="destino" id="762507DB-A097-2A93-ED38-6E4D58CE5E6B">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-07 15:07:54 UTC</createdTime>
+<generatorID>EB6FBBF4-4448-F57E-217B-64979E45FAA4</generatorID>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>A3A3C77D-0366-9768-FF89-1C25E56881C8</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 <autoIncrementCycle>false</autoIncrementCycle>
 </Column>
