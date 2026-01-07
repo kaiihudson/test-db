@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="69FF6BD5-5BCE-0A22-7319-46AD40EEA472" name="identificador tipo">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="69FF6BD5-5BCE-0A22-7319-46AD40EEA472" name="INDENTIFICADOR_TIPO">
 <createdBy>Eugenio</createdBy>
 <createdTime>2026-01-06 17:26:20 UTC</createdTime>
 <ownerDesignName>exp1-s1</ownerDesignName>
@@ -42,12 +42,13 @@
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
-<identifier id="E55B578D-7937-FA79-B8D9-BAEDEF9EB808" name="identificador_tipo_PK">
+<identifier id="E55B578D-7937-FA79-B8D9-BAEDEF9EB808" name="INDENTIFICADOR_TIPO PK">
 <createdBy>Eugenio</createdBy>
 <createdTime>2026-01-06 17:26:55 UTC</createdTime>
 <ownerDesignName>exp1-s1</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

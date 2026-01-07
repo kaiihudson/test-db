@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9F075920-CBA9-EF76-15AB-A5515B41BF10" name="pasajero">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9F075920-CBA9-EF76-15AB-A5515B41BF10" name="PASAJERO">
 <createdBy>Eugenio</createdBy>
 <createdTime>2026-01-06 17:20:10 UTC</createdTime>
 <ownerDesignName>exp1-s1</ownerDesignName>
@@ -48,7 +48,6 @@
 <engineerTo>
 <item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
@@ -59,7 +58,6 @@
 <engineerTo>
 <item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
@@ -70,7 +68,6 @@
 <engineerTo>
 <item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
@@ -81,9 +78,22 @@
 <engineerTo>
 <item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <use>0</use>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="contacto_externo" id="C209DE99-A0FE-7E0A-CFD9-E658BEC2BB94">
+<createdBy>Eugenio</createdBy>
+<createdTime>2026-01-07 15:07:01 UTC</createdTime>
+<ownerDesignName>exp1-s1</ownerDesignName>
+<engineerTo>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT006</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="telefono contacto" id="DD712E31-7F8B-3D6E-A149-BDB3B89847BE">
 <createdBy>Eugenio</createdBy>
@@ -98,12 +108,13 @@
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
-<identifier id="EA720537-20D1-9BBC-5CD8-046FFFE2BD15" name="pasajero_PK">
+<identifier id="EA720537-20D1-9BBC-5CD8-046FFFE2BD15" name="PASAJERO PK">
 <createdBy>Eugenio</createdBy>
 <createdTime>2026-01-06 17:26:05 UTC</createdTime>
 <ownerDesignName>exp1-s1</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>

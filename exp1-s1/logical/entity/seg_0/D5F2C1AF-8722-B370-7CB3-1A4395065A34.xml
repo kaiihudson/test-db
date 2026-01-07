@@ -1,5 +1,5 @@
 <?xml version = '1.0' encoding = 'UTF-8'?>
-<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D5F2C1AF-8722-B370-7CB3-1A4395065A34" name="reserva">
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D5F2C1AF-8722-B370-7CB3-1A4395065A34" name="RESERVA">
 <createdBy>Eugenio</createdBy>
 <createdTime>2026-01-06 17:21:30 UTC</createdTime>
 <ownerDesignName>exp1-s1</ownerDesignName>
@@ -111,12 +111,13 @@
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
-<identifier id="DDF98322-912C-C7BA-EC33-F0D8E5347F6F" name="reserva_PK">
+<identifier id="DDF98322-912C-C7BA-EC33-F0D8E5347F6F" name="RESERVA PK">
 <createdBy>Eugenio</createdBy>
 <createdTime>2026-01-06 17:27:28 UTC</createdTime>
 <ownerDesignName>exp1-s1</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
 <engineerTo>
-<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="true"/>
+<item key="72139424-4E9D-BA61-86CF-641BAC342676" value="false"/>
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
