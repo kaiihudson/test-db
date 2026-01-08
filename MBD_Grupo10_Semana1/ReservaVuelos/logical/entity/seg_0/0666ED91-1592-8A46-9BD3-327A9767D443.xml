@@ -15,6 +15,16 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_Pasajero" id="BBA49A8D-B1A4-00AD-5D74-BDAA3FCE68CB">
+<createdBy>msuarez</createdBy>
+<createdTime>2026-01-08 11:34:34 UTC</createdTime>
+<ownerDesignName>ReservaVuelos</ownerDesignName>
+<engineerTo>
+<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 <Attribute name="numeroPasaporte" id="9D15F605-40C0-208D-8780-4951BC8B2C24">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:16:51 UTC</createdTime>
@@ -91,10 +101,11 @@
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
 <referedAttribute>BB54F3E5-45A2-B0BB-D0E9-1300324A7064</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT037</logicalDatatype>
 <dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
@@ -107,8 +118,8 @@
 </engineerTo>
 <pk>true</pk>
 <usedAttributes>
-<attributeRef>9D15F605-40C0-208D-8780-4951BC8B2C24</attributeRef>
 <attributeRef>18D666CD-BA8F-2951-013D-4197FC468D2D</attributeRef>
+<attributeRef>BBA49A8D-B1A4-00AD-5D74-BDAA3FCE68CB</attributeRef>
 </usedAttributes>
 </identifier>
 </identifiers>
