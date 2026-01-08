@@ -108,21 +108,6 @@
 <dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_Empleado1" id="8D583C15-C3CE-51AD-4B53-72E031DC55B8">
-<createdBy>msuarez</createdBy>
-<createdTime>2026-01-07 19:07:31 UTC</createdTime>
-<generatorID>F6982C17-26E6-7E40-3CCC-4C7665CF40DF</generatorID>
-<ownerDesignName>ReservaVuelos</ownerDesignName>
-<engineerTo>
-<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
-</engineerTo>
-<referedAttribute>18D666CD-BA8F-2951-013D-4197FC468D2D</referedAttribute>
-<useDomainConstraints>false</useDomainConstraints>
-<use>1</use>
-<logicalDatatype>LOGDT037</logicalDatatype>
-<dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>5,,</ownDataTypeParameters>
-</Attribute>
 <Attribute name="id_Pasajero" id="0BCB2D3E-EB5C-FD49-D9B5-D2E55DA2F093">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-08 11:34:48 UTC</createdTime>
@@ -148,7 +133,6 @@
 <usedAttributes>
 <attributeRef>2878DBE6-6454-DC4A-7904-729CB3E008BA</attributeRef>
 <attributeRef>71C96F75-0DE6-5939-A3BA-6BF9E34C78EC</attributeRef>
-<attributeRef>8D583C15-C3CE-51AD-4B53-72E031DC55B8</attributeRef>
 <attributeRef>0BCB2D3E-EB5C-FD49-D9B5-D2E55DA2F093</attributeRef>
 <attributeRef>27475237-EA88-FEDC-268B-22E239B2ACBC</attributeRef>
 <attributeRef>7D3F45A5-D67B-13F1-7121-1412F4A8A002</attributeRef>
