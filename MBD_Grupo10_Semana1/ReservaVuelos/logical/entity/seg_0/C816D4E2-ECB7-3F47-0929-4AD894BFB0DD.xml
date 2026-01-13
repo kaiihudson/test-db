@@ -78,6 +78,21 @@
 <logicalDatatype>LOGDT014</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
+<Attribute name="matricula" id="8AAA20F1-C8FA-1DB7-4CA0-B1DB79F0C477">
+<createdBy>msuarez</createdBy>
+<createdTime>2026-01-13 23:13:35 UTC</createdTime>
+<generatorID>C3884A78-4ECC-4595-8D71-6C5614C9D370</generatorID>
+<ownerDesignName>ReservaVuelos</ownerDesignName>
+<engineerTo>
+<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
+</engineerTo>
+<referedAttribute>DBEEE5AE-C17F-1EA3-5EC9-AA65B44B6031</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
 <identifier id="7C34B11B-D866-38B8-9A1A-5CBE633858B0" name="VUELO PK">

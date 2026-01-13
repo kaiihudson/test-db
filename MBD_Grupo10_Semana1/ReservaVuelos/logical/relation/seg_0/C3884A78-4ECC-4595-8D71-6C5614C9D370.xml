@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Avion-Vuelo" directorySegmentName="seg_0" id="C3884A78-4ECC-4595-8D71-6C5614C9D370">
+<createdBy>msuarez</createdBy>
+<createdTime>2026-01-13 23:13:35 UTC</createdTime>
+<ownerDesignName>ReservaVuelos</ownerDesignName>
+<engineerTo>
+<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
+</engineerTo>
+<sourcePk>21D49817-92B2-590E-C0A3-D64CCBC3ADD5</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>55E23626-D8FB-F52F-8B42-C386939A13C7</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>C816D4E2-ECB7-3F47-0929-4AD894BFB0DD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

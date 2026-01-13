@@ -22,8 +22,11 @@
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
-<use>0</use>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="numeroPasaporte" id="9D15F605-40C0-208D-8780-4951BC8B2C24">
 <createdBy>msuarez</createdBy>
@@ -58,7 +61,6 @@
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT007</logicalDatatype>
@@ -71,7 +73,6 @@
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT037</logicalDatatype>
@@ -85,7 +86,6 @@
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT037</logicalDatatype>

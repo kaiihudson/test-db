@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="AFP-Piloto" directorySegmentName="seg_0" id="F0D30E33-00A8-9A34-B809-2CDF9B33CDAD">
+<createdBy>msuarez</createdBy>
+<createdTime>2026-01-13 23:05:08 UTC</createdTime>
+<ownerDesignName>ReservaVuelos</ownerDesignName>
+<engineerTo>
+<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
+</engineerTo>
+<sourcePk>BC6117BC-AB4D-B4DE-ECD8-3A7AAC63B3E7</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>340025F2-4592-84F2-8B6E-DAB45CD61AA3</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>E981A35F-814A-0DD9-E708-96F5EB14FF4B</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

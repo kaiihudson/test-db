@@ -41,10 +41,10 @@
 <dataTypePrecision>9</dataTypePrecision>
 <ownDataTypeParameters>,9,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_Afp" id="A33FE2B9-4370-648A-E44E-023DA099D5E7">
+<Attribute name="id_Afp1" id="5AEA8625-746C-9182-F290-EF1E17850D69">
 <createdBy>msuarez</createdBy>
-<createdTime>2026-01-13 18:22:10 UTC</createdTime>
-<generatorID>D4094C75-07E7-25D1-BCD4-C835DFFD018A</generatorID>
+<createdTime>2026-01-13 23:04:56 UTC</createdTime>
+<generatorID>5107770B-90C6-2C45-8E46-CDFD666DA5AC</generatorID>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
@@ -54,7 +54,7 @@
 <use>1</use>
 <logicalDatatype>LOGDT037</logicalDatatype>
 <dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>5,,</ownDataTypeParameters>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
