@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="numeroVuelo" id="1AA288C7-B60B-C463-1BAD-A8E311A05C49">
+<Attribute name="numero_vuelo" id="1AA288C7-B60B-C463-1BAD-A8E311A05C49">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:15:17 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -28,7 +28,7 @@
 <dataTypeSize>30</dataTypeSize>
 <ownDataTypeParameters>30,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="fechaDespegue" id="BC445671-CE7D-681B-49A4-14310090981B">
+<Attribute name="fecha_despegue" id="BC445671-CE7D-681B-49A4-14310090981B">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:13:46 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -40,20 +40,32 @@
 <logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="horaSalida" id="07054EAA-2D1C-0B62-1079-9960C16A95DB">
+<Attribute name="hora_salida" id="07054EAA-2D1C-0B62-1079-9960C16A95DB">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:15:45 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
-<nullsAllowed>true</nullsAllowed>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT014</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="fechaLlegada" id="D60F461A-6ABE-39F6-6C62-1B8B7CEBB160">
+<Attribute name="ciudad_origen" id="D7B1EDF9-E506-F731-130A-A3CAACC1BEEA">
+<createdBy>msuarez</createdBy>
+<createdTime>2026-01-15 13:50:14 UTC</createdTime>
+<ownerDesignName>ReservaVuelos</ownerDesignName>
+<engineerTo>
+<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_lllegada_destino" id="D60F461A-6ABE-39F6-6C62-1B8B7CEBB160">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:14:05 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -65,7 +77,7 @@
 <logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="horaLlegada" id="9D199330-FC79-3124-3F92-75646627AFE3">
+<Attribute name="hora_llegada" id="9D199330-FC79-3124-3F92-75646627AFE3">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:36:58 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -77,6 +89,19 @@
 <use>1</use>
 <logicalDatatype>LOGDT014</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ciudad_destino" id="7D7C466C-A414-E6DE-5B2F-6381F5728410">
+<createdBy>msuarez</createdBy>
+<createdTime>2026-01-15 13:51:16 UTC</createdTime>
+<ownerDesignName>ReservaVuelos</ownerDesignName>
+<engineerTo>
+<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>100</dataTypeSize>
+<ownDataTypeParameters>100,,</ownDataTypeParameters>
 </Attribute>
 <Attribute name="matricula" id="8AAA20F1-C8FA-1DB7-4CA0-B1DB79F0C477">
 <createdBy>msuarez</createdBy>

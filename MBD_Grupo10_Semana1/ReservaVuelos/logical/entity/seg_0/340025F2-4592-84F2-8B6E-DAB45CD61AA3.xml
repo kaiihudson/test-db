@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="id_Afp" id="ECC48950-A141-9579-CFA1-3FB6E95C2DFC">
+<Attribute name="id_afp" id="ECC48950-A141-9579-CFA1-3FB6E95C2DFC">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 17:56:28 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>

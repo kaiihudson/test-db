@@ -28,7 +28,7 @@
 <dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="rutEmpleado" id="0C584C31-3811-5DE1-15AD-1C1D6CB1AB36">
+<Attribute name="rut_empleado" id="0C584C31-3811-5DE1-15AD-1C1D6CB1AB36">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 17:58:54 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -41,7 +41,7 @@
 <dataTypeSize>12</dataTypeSize>
 <ownDataTypeParameters>12,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nombreCompleto" id="E8830369-E6A8-21AF-56AC-3439F9BAA126">
+<Attribute name="nombre_completo" id="E8830369-E6A8-21AF-56AC-3439F9BAA126">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:00:41 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -67,7 +67,7 @@
 <dataTypeSize>250</dataTypeSize>
 <ownDataTypeParameters>250,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="sueldoBase" id="D8BE7989-C979-C2B8-86A8-921FF69BE269">
+<Attribute name="sueldo_base" id="D8BE7989-C979-C2B8-86A8-921FF69BE269">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:09:41 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -81,7 +81,7 @@
 <dataTypeScale>2</dataTypeScale>
 <ownDataTypeParameters>,10,2</ownDataTypeParameters>
 </Attribute>
-<Attribute name="fechaIngreso" id="5915EAC8-4777-AA51-9265-23E528308962">
+<Attribute name="fecha_ingreso" id="5915EAC8-4777-AA51-9265-23E528308962">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:10:20 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -119,7 +119,7 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="telefonoEmergencia" id="9A51E377-BBBE-6248-0ACC-1F408E25748E">
+<Attribute name="telefono_emergencia" id="9A51E377-BBBE-6248-0ACC-1F408E25748E">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-08 11:49:09 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>

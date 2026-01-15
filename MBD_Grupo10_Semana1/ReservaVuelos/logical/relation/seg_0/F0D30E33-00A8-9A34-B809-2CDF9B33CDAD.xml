@@ -8,8 +8,8 @@
 </engineerTo>
 <sourcePk>BC6117BC-AB4D-B4DE-ECD8-3A7AAC63B3E7</sourcePk>
 <identifying>false</identifying>
-<optionalSource>true</optionalSource>
-<optionalTarget>false</optionalTarget>
+<optionalSource>false</optionalSource>
+<optionalTarget>true</optionalTarget>
 <sourceCardinality>1</sourceCardinality>
 <sourceEntity>340025F2-4592-84F2-8B6E-DAB45CD61AA3</sourceEntity>
 <targetCardinalityString>*</targetCardinalityString>

@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="numeroReserva" id="2878DBE6-6454-DC4A-7904-729CB3E008BA">
+<Attribute name="numero_reserva" id="2878DBE6-6454-DC4A-7904-729CB3E008BA">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:19:55 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -28,7 +28,7 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="fechaReserva" id="9E511600-5795-2BE3-FA31-BE15E095B66F">
+<Attribute name="fecha_reserva" id="9E511600-5795-2BE3-FA31-BE15E095B66F">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:21:02 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -40,7 +40,7 @@
 <logicalDatatype>LOGDT007</logicalDatatype>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="fechaViaje" id="7497A6D9-3E25-3245-525C-E4A9A47443EB">
+<Attribute name="fecha_viaje" id="7497A6D9-3E25-3245-525C-E4A9A47443EB">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:22:41 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -80,7 +80,7 @@
 <dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_Pasajero" id="854DFAFF-50FC-5432-36DD-160F2111AEA9">
+<Attribute name="id_pasajero" id="854DFAFF-50FC-5432-36DD-160F2111AEA9">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 23:09:09 UTC</createdTime>
 <generatorID>9D4490FB-C161-EF85-B57A-69C24E546149</generatorID>
@@ -88,6 +88,7 @@
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <referedAttribute>BBA49A8D-B1A4-00AD-5D74-BDAA3FCE68CB</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
@@ -95,7 +96,7 @@
 <dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="numeroVuelo" id="D66F79F7-5477-8599-4BE6-F956E875E350">
+<Attribute name="numero_vuelo" id="D66F79F7-5477-8599-4BE6-F956E875E350">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 23:20:50 UTC</createdTime>
 <generatorID>D68DD337-B6D0-10AC-2368-2C6C90869B42</generatorID>
@@ -103,6 +104,7 @@
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <referedAttribute>1AA288C7-B60B-C463-1BAD-A8E311A05C49</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>

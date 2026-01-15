@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="EmpAdministrativo-Pasajero" directorySegmentName="seg_0" id="9D0781A3-5190-B9BB-221F-9B5F288596E7">
+<createdBy>msuarez</createdBy>
+<createdTime>2026-01-15 13:44:32 UTC</createdTime>
+<ownerDesignName>ReservaVuelos</ownerDesignName>
+<engineerTo>
+<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
+</engineerTo>
+<sourcePk>53156C6B-37F7-4098-0440-08F7CDA73EE8</sourcePk>
+<targetPk>3E21D682-904C-76C8-5F0F-93E33C19DBC6</targetPk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E117A62B-1C5F-7C4B-2B77-101D8646AA4B</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>0666ED91-1592-8A46-9BD3-327A9767D443</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

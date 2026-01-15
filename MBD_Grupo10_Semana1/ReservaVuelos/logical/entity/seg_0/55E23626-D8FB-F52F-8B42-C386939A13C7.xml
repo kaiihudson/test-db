@@ -41,7 +41,7 @@
 <dataTypeSize>50</dataTypeSize>
 <ownDataTypeParameters>50,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="modeloAeronave" id="801CF911-E54C-25F6-767B-96A04B0A5203">
+<Attribute name="modelo_aeronave" id="801CF911-E54C-25F6-767B-96A04B0A5203">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 23:12:26 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>

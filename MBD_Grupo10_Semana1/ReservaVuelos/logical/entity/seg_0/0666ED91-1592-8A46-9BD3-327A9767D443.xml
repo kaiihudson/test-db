@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="id_Pasajero" id="BBA49A8D-B1A4-00AD-5D74-BDAA3FCE68CB">
+<Attribute name="id_pasajero" id="BBA49A8D-B1A4-00AD-5D74-BDAA3FCE68CB">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-08 11:34:34 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -28,7 +28,7 @@
 <dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="numeroPasaporte" id="9D15F605-40C0-208D-8780-4951BC8B2C24">
+<Attribute name="numero_pasaporte" id="9D15F605-40C0-208D-8780-4951BC8B2C24">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:16:51 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -41,7 +41,7 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="nombreCompleto" id="9BC096F6-612E-4CE2-61BA-191342C042AB">
+<Attribute name="nombre_completo" id="9BC096F6-612E-4CE2-61BA-191342C042AB">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:17:33 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -54,7 +54,7 @@
 <dataTypeSize>100</dataTypeSize>
 <ownDataTypeParameters>100,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="fechaNacimiento" id="7CB192CD-BA80-9E92-ECF5-3F3C835FBD18">
+<Attribute name="fecha_nacimiento" id="7CB192CD-BA80-9E92-ECF5-3F3C835FBD18">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-07 18:18:01 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -92,7 +92,7 @@
 <dataTypeSize>100</dataTypeSize>
 <ownDataTypeParameters>100,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="telefonoEmergencia" id="D281ED7B-6503-A1A4-B991-3856FA32A4FF">
+<Attribute name="telefono_emergencia" id="D281ED7B-6503-A1A4-B991-3856FA32A4FF">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-08 11:48:44 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -105,6 +105,21 @@
 <logicalDatatype>LOGDT037</logicalDatatype>
 <dataTypeSize>100</dataTypeSize>
 <ownDataTypeParameters>100,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_administrativo" id="F93FCB4C-6716-9BCB-5F83-CE107ABD2A9C">
+<createdBy>msuarez</createdBy>
+<createdTime>2026-01-15 13:44:32 UTC</createdTime>
+<generatorID>9D0781A3-5190-B9BB-221F-9B5F288596E7</generatorID>
+<ownerDesignName>ReservaVuelos</ownerDesignName>
+<engineerTo>
+<item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
+</engineerTo>
+<referedAttribute>79C166E6-EF45-4737-90EE-93814592FA2B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT037</logicalDatatype>
+<dataTypeSize>5</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

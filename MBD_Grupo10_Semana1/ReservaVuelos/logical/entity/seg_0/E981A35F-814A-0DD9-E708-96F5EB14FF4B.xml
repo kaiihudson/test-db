@@ -28,7 +28,7 @@
 <dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="horasVueloAcumuladas" id="4A0B0B8C-417B-1E3D-BFAC-F0AA6D3D4B45">
+<Attribute name="horas_vuelo_acumuladas" id="4A0B0B8C-417B-1E3D-BFAC-F0AA6D3D4B45">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 17:48:40 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -41,7 +41,7 @@
 <dataTypePrecision>9</dataTypePrecision>
 <ownDataTypeParameters>,9,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_Afp1" id="A254495C-3632-C828-E29A-607D6B3D940B">
+<Attribute name="id_afp" id="A254495C-3632-C828-E29A-607D6B3D940B">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 23:05:08 UTC</createdTime>
 <generatorID>F0D30E33-00A8-9A34-B809-2CDF9B33CDAD</generatorID>
@@ -49,12 +49,13 @@
 <engineerTo>
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
+<nullsAllowed>true</nullsAllowed>
 <referedAttribute>ECC48950-A141-9579-CFA1-3FB6E95C2DFC</referedAttribute>
 <useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT037</logicalDatatype>
 <dataTypeSize>5</dataTypeSize>
-<ownDataTypeParameters>,,</ownDataTypeParameters>
+<ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
 </attributes>
 <identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">

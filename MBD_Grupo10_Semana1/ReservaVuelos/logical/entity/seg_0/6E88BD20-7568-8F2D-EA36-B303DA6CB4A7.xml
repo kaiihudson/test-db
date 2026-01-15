@@ -15,7 +15,7 @@
 <minVolumes>0</minVolumes>
 <normalForm>Third</normalForm>
 <attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
-<Attribute name="id_Equipaje" id="7623B98E-3178-5333-EEA1-EF98732A9F3C">
+<Attribute name="id_equipaje" id="7623B98E-3178-5333-EEA1-EF98732A9F3C">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 23:09:36 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -28,7 +28,7 @@
 <dataTypeSize>5</dataTypeSize>
 <ownDataTypeParameters>5,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="colorMaleta" id="B12B3EFA-A073-AAAC-C067-256073552392">
+<Attribute name="color_maleta" id="B12B3EFA-A073-AAAC-C067-256073552392">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 23:10:03 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -41,7 +41,7 @@
 <dataTypeSize>20</dataTypeSize>
 <ownDataTypeParameters>20,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="pesoEnKg" id="80A57407-0F47-9BF7-C937-720A630E537E">
+<Attribute name="peso_en_kg" id="80A57407-0F47-9BF7-C937-720A630E537E">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 23:10:19 UTC</createdTime>
 <ownerDesignName>ReservaVuelos</ownerDesignName>
@@ -69,7 +69,7 @@
 <dataTypeSize>200</dataTypeSize>
 <ownDataTypeParameters>200,,</ownDataTypeParameters>
 </Attribute>
-<Attribute name="id_Pasajero" id="DE73F38D-B769-D556-2799-3D310970C42E">
+<Attribute name="id_pasajero" id="DE73F38D-B769-D556-2799-3D310970C42E">
 <createdBy>msuarez</createdBy>
 <createdTime>2026-01-13 23:11:26 UTC</createdTime>
 <generatorID>9B3EBD54-4C67-258A-9679-A2CCCF531815</generatorID>
@@ -78,6 +78,7 @@
 <item key="0E558395-F248-1744-4966-1BC8B2B6FA56" value="true"/>
 </engineerTo>
 <referedAttribute>BBA49A8D-B1A4-00AD-5D74-BDAA3FCE68CB</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
 <use>1</use>
 <logicalDatatype>LOGDT037</logicalDatatype>
 <dataTypeSize>5</dataTypeSize>
